@@ -5,6 +5,7 @@ import { About } from "@/components/About";
 import { Skills } from "@/components/Skills";
 import { Experience } from "@/components/Experience";
 import { Projects } from "@/components/Projects";
+import { TechnicalApproach } from "@/components/TechnicalApproach";
 import { Contact } from "@/components/Contact";
 
 export default function Home() {
@@ -20,6 +21,7 @@ export default function Home() {
           <Skills />
           <Experience />
           <Projects />
+          <TechnicalApproach />
           <Contact />
         </div>
       </div>
@@ -30,9 +32,11 @@ export default function Home() {
             &copy; {new Date().getFullYear()} Marcellous AI Systems. All rights reserved.
           </p>
           <div className="mt-4 flex items-center justify-center space-x-4 text-xs text-muted-foreground/50">
-            <span>Designed with precision</span>
+            <span>Systems Engineering</span>
             <span>&bull;</span>
-            <span>Built for scale</span>
+            <span>AI Architecture</span>
+            <span>&bull;</span>
+            <span>Automation</span>
           </div>
         </div>
       </footer>

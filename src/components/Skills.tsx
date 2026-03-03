@@ -8,7 +8,7 @@ const skillCategories = [
   {
     title: "Systems & Architecture",
     icon: <Cpu className="h-8 w-8 text-primary" />,
-    skills: ["Distributed Systems", "Microservices", "Event-Driven Arch", "Performance Tuning", "System Design"],
+    skills: ["Multi-Agent Coordination Design", "API-Oriented System Modeling", "Distributed Systems", "Microservices", "System Design"],
   },
   {
     title: "Automation & Backend",
@@ -48,8 +48,8 @@ export function Skills() {
     <section id="skills" ref={sectionRef} className="py-24 px-6 md:px-12 lg:px-24 bg-secondary/30">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16 reveal-on-scroll">
-          <h2 className="text-primary font-headline tracking-wider text-sm uppercase mb-4">Technical Prowess</h2>
-          <h3 className="text-4xl font-bold tracking-tight">Expertise in AI & Engineering</h3>
+          <h2 className="text-primary font-headline tracking-wider text-sm uppercase mb-4">Engineering Capabilities</h2>
+          <h3 className="text-4xl font-bold tracking-tight">Core Technical Expertise</h3>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">

@@ -44,7 +44,6 @@ export function Contact() {
 
   async function onSubmit(values: z.infer<typeof formSchema>) {
     setIsSubmitting(true);
-    // Simulate API call to Firestore/Server Action
     try {
       await new Promise((resolve) => setTimeout(resolve, 1500));
       console.log("Form values stored:", values);
@@ -84,11 +83,11 @@ export function Contact() {
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-20">
           <div className="reveal-on-scroll">
-            <h2 className="text-primary font-headline tracking-wider text-sm uppercase mb-4">Get In Touch</h2>
-            <h3 className="text-4xl md:text-5xl font-bold mb-8 tracking-tight">Let's build something <span className="text-accent">extraordinary</span> together.</h3>
+            <h2 className="text-primary font-headline tracking-wider text-sm uppercase mb-4">Contact</h2>
+            <h3 className="text-4xl md:text-5xl font-bold mb-8 tracking-tight">Let's discuss <span className="text-accent">system</span> architecture.</h3>
             
             <p className="text-lg text-muted-foreground mb-12 max-w-lg leading-relaxed">
-              Have a project in mind or just want to chat about AI systems? My inbox is always open. Whether it's a specific technical inquiry or a visionary partnership idea, I'm eager to connect.
+              Have a project involving AI orchestration or distributed systems? My inbox is open for technical inquiries and visionary engineering partnerships.
             </p>
 
             <div className="space-y-8">
@@ -98,7 +97,7 @@ export function Contact() {
                 </div>
                 <div>
                   <h4 className="text-sm font-headline text-muted-foreground uppercase tracking-widest">Email</h4>
-                  <p className="text-lg font-bold">marcellous.systems@engineer.com</p>
+                  <p className="text-lg font-bold">marcelloussearcy1@gmail.com</p>
                 </div>
               </div>
               
@@ -117,9 +116,9 @@ export function Contact() {
             {isSuccess ? (
               <div className="h-full flex flex-col items-center justify-center p-12 bg-secondary/20 rounded-2xl border border-primary/20 text-center animate-in zoom-in duration-500">
                 <CheckCircle2 className="h-20 w-20 text-primary mb-6" />
-                <h4 className="text-3xl font-bold mb-4 font-headline">Message Delivered!</h4>
+                <h4 className="text-3xl font-bold mb-4 font-headline">Inquiry Transmitted!</h4>
                 <p className="text-muted-foreground text-lg mb-8">
-                  Your inquiry has been successfully transmitted. I'll review it and get back to you within 24-48 hours.
+                  Your request has been received. I review all technical inquiries within 24-48 hours.
                 </p>
                 <Button variant="outline" onClick={() => setIsSuccess(false)}>Send Another Message</Button>
               </div>
@@ -135,7 +134,7 @@ export function Contact() {
                           <FormItem>
                             <FormLabel className="text-sm font-headline uppercase tracking-widest">Name</FormLabel>
                             <FormControl>
-                              <Input placeholder="John Doe" className="bg-background/50 h-12" {...field} />
+                              <Input placeholder="Engineering Lead" className="bg-background/50 h-12" {...field} />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -148,7 +147,7 @@ export function Contact() {
                           <FormItem>
                             <FormLabel className="text-sm font-headline uppercase tracking-widest">Email Address</FormLabel>
                             <FormControl>
-                              <Input placeholder="john@example.com" className="bg-background/50 h-12" {...field} />
+                              <Input placeholder="contact@organization.com" className="bg-background/50 h-12" {...field} />
                             </FormControl>
                             <FormMessage />
                           </FormItem>
@@ -162,7 +161,7 @@ export function Contact() {
                         <FormItem>
                           <FormLabel className="text-sm font-headline uppercase tracking-widest">Subject</FormLabel>
                           <FormControl>
-                            <Input placeholder="Project Inquiry" className="bg-background/50 h-12" {...field} />
+                            <Input placeholder="Technical Inquiry" className="bg-background/50 h-12" {...field} />
                           </FormControl>
                           <FormMessage />
                         </FormItem>
@@ -176,7 +175,7 @@ export function Contact() {
                           <FormLabel className="text-sm font-headline uppercase tracking-widest">Message</FormLabel>
                           <FormControl>
                             <Textarea 
-                              placeholder="Tell me about your project or vision..." 
+                              placeholder="Describe your system requirements or technical vision..." 
                               className="bg-background/50 min-h-[150px] resize-none" 
                               {...field} 
                             />
@@ -187,9 +186,9 @@ export function Contact() {
                     />
                     <Button type="submit" className="w-full h-14 text-lg font-bold group" disabled={isSubmitting}>
                       {isSubmitting ? (
-                        <span className="flex items-center"><div className="h-4 w-4 border-2 border-white/30 border-t-white rounded-full animate-spin mr-2" /> Sending...</span>
+                        <span className="flex items-center"><div className="h-4 w-4 border-2 border-white/30 border-t-white rounded-full animate-spin mr-2" /> Processing...</span>
                       ) : (
-                        <span className="flex items-center">Send Message <Send className="ml-2 h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" /></span>
+                        <span className="flex items-center">Send Inquiry <Send className="ml-2 h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" /></span>
                       )}
                     </Button>
                   </form>

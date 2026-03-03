@@ -6,18 +6,17 @@ import { ArrowRight, ChevronDown } from "lucide-react";
 export function Hero() {
   return (
     <section className="relative h-screen flex flex-col items-center justify-center text-center px-6 overflow-hidden">
-      {/* Background blobs for visual flair */}
       <div className="absolute top-1/4 -left-20 w-72 h-72 bg-primary/20 rounded-full blur-[120px] pointer-events-none" />
       <div className="absolute bottom-1/4 -right-20 w-72 h-72 bg-accent/20 rounded-full blur-[120px] pointer-events-none" />
 
       <div className="relative z-10 max-w-4xl space-y-8">
         <div className="space-y-4 animate-fade-in-up">
-          <p className="text-primary font-headline tracking-widest text-sm uppercase">AI Systems Architect & Engineer</p>
+          <p className="text-primary font-headline tracking-widest text-sm uppercase">Systems Engineer specializing in AI-Driven Automation</p>
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight">
-            Building the Future of <span className="text-primary">Intelligent</span> Systems.
+            AI Systems Architect & <span className="text-primary">Automation</span> Engineer.
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-            I specialize in architecting robust AI infrastructures, complex automation workflows, and scalable distributed systems that drive real-world impact.
+            Designing scalable backend systems, AI orchestration pipelines, and distributed automation frameworks.
           </p>
         </div>
 

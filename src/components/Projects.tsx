@@ -11,34 +11,38 @@ import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 const projects = [
   {
-    title: "AI Automation Hub",
-    description: "A comprehensive platform for orchestrating complex AI workflows using custom LLM agents and multi-cloud serverless functions.",
-    image: PlaceHolderImages.find(img => img.id === 'project-ai-automation')?.imageUrl || "",
-    tags: ["TypeScript", "Python", "Docker", "AWS"],
+    title: "AutoMed-AG2",
+    subtitle: "Multi-Agent Coordination Framework",
+    description: "A high-scale orchestration framework designed for coordinating autonomous agents. Focused on strict state management, conflict resolution, and reliable message passing under heavy system constraints.",
+    image: PlaceHolderImages.find(img => img.id === 'project-automed-ag2')?.imageUrl || "",
+    tags: ["Distributed Systems", "Agentic AI", "Python", "gRPC"],
+    demoLink: "#",
+    githubLink: "#",
+  },
+  {
+    title: "Agentic RAG Workflow Engine",
+    subtitle: "Contextual Intelligence Pipeline",
+    description: "An advanced workflow engine for retrieval-augmented generation. Optimized for scalability and low-latency retrieval across complex vector stores with integrated agent reasoning steps.",
+    image: PlaceHolderImages.find(img => img.id === 'project-agentic-rag')?.imageUrl || "",
+    tags: ["LLM Ops", "Vector DBs", "FastAPI", "AsyncIO"],
     demoLink: "#",
     githubLink: "#",
   },
   {
     title: "Distributed Monitoring Engine",
-    description: "High-performance monitoring system for distributed microservices architecture, providing real-time telemetry and anomaly detection.",
-    image: PlaceHolderImages.find(img => img.id === 'project-distributed-systems')?.imageUrl || "",
+    subtitle: "System Observability Architecture",
+    description: "Built for high-performance monitoring of distributed microservices. Emphasizes architecture observability, providing real-time telemetry and predictive anomaly detection.",
+    image: PlaceHolderImages.find(img => img.id === 'project-monitoring-sim')?.imageUrl || "",
     tags: ["Go", "Redis", "Prometheus", "Kafka"],
     demoLink: "#",
     githubLink: "#",
   },
   {
-    title: "NLP Content Intelligence",
-    description: "Advanced natural language processing engine that analyzes large volumes of text for sentiment, entities, and semantic relationships.",
-    image: PlaceHolderImages.find(img => img.id === 'project-nlp-engine')?.imageUrl || "",
-    tags: ["PyTorch", "FastAPI", "MongoDB", "ElasticSearch"],
-    demoLink: "#",
-    githubLink: "#",
-  },
-  {
     title: "Cloud Scale Optimizer",
-    description: "Intelligent autoscaling tool that uses predictive modeling to optimize cloud resource consumption and reduce costs by up to 30%.",
-    image: PlaceHolderImages.find(img => img.id === 'project-cloud-infra')?.imageUrl || "",
-    tags: ["Kubernetes", "Terraform", "Node.js", "GCP"],
+    subtitle: "Predictive Resource Allocation",
+    description: "Intelligent autoscaling tool that uses predictive modeling to optimize cloud resource consumption, handling dynamic scaling across heterogeneous cloud environments.",
+    image: PlaceHolderImages.find(img => img.id === 'project-ai-testing')?.imageUrl || "",
+    tags: ["Kubernetes", "Terraform", "Cloud Architecture"],
     demoLink: "#",
     githubLink: "#",
   },
@@ -66,11 +70,11 @@ export function Projects() {
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 reveal-on-scroll">
           <div>
-            <h2 className="text-primary font-headline tracking-wider text-sm uppercase mb-4">Portfolio Showcase</h2>
-            <h3 className="text-4xl font-bold tracking-tight">Recent Projects</h3>
+            <h2 className="text-primary font-headline tracking-wider text-sm uppercase mb-4">Selected Systems Projects</h2>
+            <h3 className="text-4xl font-bold tracking-tight">Technical Implementations</h3>
           </div>
           <Link href="#" className="mt-4 md:mt-0 text-primary hover:text-accent font-medium flex items-center transition-colors">
-            View All Projects <ExternalLink className="ml-2 h-4 w-4" />
+            View Technical Documentation <ExternalLink className="ml-2 h-4 w-4" />
           </Link>
         </div>
 
@@ -105,8 +109,9 @@ export function Projects() {
                     </Badge>
                   ))}
                 </div>
-                <h4 className="text-2xl font-bold mb-4 font-headline">{project.title}</h4>
-                <p className="text-muted-foreground leading-relaxed mb-6">
+                <h4 className="text-2xl font-bold font-headline">{project.title}</h4>
+                <div className="text-accent text-sm font-medium mb-4">{project.subtitle}</div>
+                <p className="text-muted-foreground leading-relaxed">
                   {project.description}
                 </p>
               </CardContent>

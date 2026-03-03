@@ -2,28 +2,34 @@
 {
   "placeholderImages": [
     {
-      "id": "project-ai-automation",
-      "description": "AI-powered workflow automation platform dashboard",
-      "imageUrl": "https://picsum.photos/seed/ai-auto/800/600",
-      "imageHint": "automation dashboard"
-    },
-    {
-      "id": "project-distributed-systems",
-      "description": "Visualization of a distributed microservices architecture",
-      "imageUrl": "https://picsum.photos/seed/dist-sys/800/600",
+      "id": "project-automed-ag2",
+      "description": "Visualization of a multi-agent coordination framework architecture",
+      "imageUrl": "https://picsum.photos/seed/automed/800/600",
       "imageHint": "network architecture"
     },
     {
-      "id": "project-cloud-infra",
-      "description": "Cloud infrastructure monitoring and scaling interface",
-      "imageUrl": "https://picsum.photos/seed/cloud-mon/800/600",
-      "imageHint": "cloud data"
+      "id": "project-agentic-rag",
+      "description": "Workflow engine for agentic RAG systems with data flow paths",
+      "imageUrl": "https://picsum.photos/seed/rag-engine/800/600",
+      "imageHint": "data pipeline"
     },
     {
-      "id": "project-nlp-engine",
-      "description": "Natural language processing engine interface with data streams",
-      "imageUrl": "https://picsum.photos/seed/nlp-engine/800/600",
-      "imageHint": "ai software"
+      "id": "project-monitoring-sim",
+      "description": "Distributed monitoring simulation dashboard showing system nodes",
+      "imageUrl": "https://picsum.photos/seed/mon-sim/800/600",
+      "imageHint": "system monitoring"
+    },
+    {
+      "id": "project-ai-testing",
+      "description": "Containerized AI testing environment configuration view",
+      "imageUrl": "https://picsum.photos/seed/ai-test/800/600",
+      "imageHint": "cloud terminal"
+    },
+    {
+      "id": "technical-abstract",
+      "description": "Abstract technical network topology graphic",
+      "imageUrl": "https://picsum.photos/seed/tech-mesh/600/600",
+      "imageHint": "abstract network"
     }
   ]
 }

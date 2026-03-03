@@ -3,6 +3,7 @@
 
 import { useEffect, useRef } from "react";
 import Image from "next/image";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export function About() {
   const sectionRef = useRef<HTMLDivElement>(null);
@@ -25,6 +26,8 @@ export function About() {
     return () => observer.disconnect();
   }, []);
 
+  const technicalImage = PlaceHolderImages.find(img => img.id === 'technical-abstract')?.imageUrl || "";
+
   return (
     <section id="about" ref={sectionRef} className="py-24 px-6 md:px-12 lg:px-24">
       <div className="max-w-7xl mx-auto">
@@ -32,33 +35,36 @@ export function About() {
           <div className="reveal-on-scroll">
             <h2 className="text-primary font-headline tracking-wider text-sm uppercase mb-4">The Professional Identity</h2>
             <h3 className="text-4xl md:text-5xl font-bold mb-8 tracking-tight leading-tight">
-              Bridging the gap between <span className="text-accent">human intuition</span> and machine intelligence.
+              Modular architecture for <span className="text-accent">complex</span> systems.
             </h3>
             <div className="space-y-6 text-lg text-muted-foreground leading-relaxed">
               <p>
-                Hello, I'm Marcellous. With a deep focus on AI Systems and Architecture, I thrive at the intersection of backend engineering and cutting-edge machine learning.
+                I specialize in modular system architecture, workflow automation, and AI-integrated backend engineering. My focus is building reliable, production-ready systems that scale across cloud environments and complex operational constraints.
               </p>
               <p>
-                My approach combines the rigor of classical software engineering with the adaptability required for modern AI applications. Whether it's optimizing a distributed model pipeline or designing a zero-latency automation engine, I build for scale, performance, and reliability.
+                My approach prioritizes system observability and strict engineering rigor. Whether it's designing multi-agent coordination frameworks or optimizing distributed data flows, I aim for technical authority and clean execution.
               </p>
               <p>
-                Outside of coding, I'm passionate about researching cloud infrastructure paradigms and sharing knowledge about technical systems that last.
+                "I build systems that are modular, observable, and automation-ready. My approach prioritizes maintainability, performance tuning, and cloud-aligned deployment strategies."
               </p>
             </div>
           </div>
 
           <div className="relative reveal-on-scroll" style={{ transitionDelay: '200ms' }}>
             <div className="relative w-full aspect-square max-w-md mx-auto">
-              <div className="absolute inset-0 bg-primary/20 rounded-2xl transform rotate-3" />
-              <div className="absolute inset-0 bg-accent/20 rounded-2xl transform -rotate-3" />
-              <div className="relative h-full w-full rounded-2xl overflow-hidden border border-white/10 shadow-2xl">
+              <div className="absolute inset-0 bg-primary/10 rounded-2xl border border-primary/20" />
+              <div className="relative h-full w-full rounded-2xl overflow-hidden border border-white/10 shadow-2xl bg-secondary/20 flex items-center justify-center p-8">
                 <Image
-                  src="https://picsum.photos/seed/marcellous/600/600"
-                  alt="Marcellous Profile"
+                  src={technicalImage}
+                  alt="Technical Systems Topology"
                   fill
-                  className="object-cover"
-                  data-ai-hint="professional portrait"
+                  className="object-cover opacity-60 mix-blend-overlay"
+                  data-ai-hint="network mesh"
                 />
+                <div className="relative z-10 text-center space-y-4">
+                  <div className="text-primary font-headline text-4xl font-bold opacity-20">010101</div>
+                  <div className="text-accent font-headline text-lg tracking-widest uppercase opacity-40">System Architecture</div>
+                </div>
               </div>
             </div>
           </div>
