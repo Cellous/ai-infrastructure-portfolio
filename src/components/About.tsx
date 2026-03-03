@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useEffect, useRef } from "react";
@@ -33,19 +32,19 @@ export function About() {
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <div className="reveal-on-scroll">
-            <h2 className="text-primary font-headline tracking-wider text-sm uppercase mb-4">The Professional Identity</h2>
+            <h2 className="text-primary font-headline tracking-wider text-sm uppercase mb-4">Professional Identity</h2>
             <h3 className="text-4xl md:text-5xl font-bold mb-8 tracking-tight leading-tight">
-              Modular architecture for <span className="text-accent">complex</span> systems.
+              Deterministic behavior for <span className="text-accent">complex</span> cloud systems.
             </h3>
             <div className="space-y-6 text-lg text-muted-foreground leading-relaxed">
               <p>
-                I specialize in modular system architecture, workflow automation, and AI-integrated backend engineering. My focus is building reliable, production-ready systems that scale across cloud environments and complex operational constraints.
+                I specialize in building reliable, containerized, and production-ready systems that support modern DevOps and platform engineering environments. My focus is modular system architecture and cloud-native automation.
               </p>
               <p>
-                My approach prioritizes system observability and strict engineering rigor. Whether it's designing multi-agent coordination frameworks or optimizing distributed data flows, I aim for technical authority and clean execution.
+                Whether it's designing multi-agent coordination frameworks or optimizing distributed data flows, I focus on deterministic behavior, maintainable system boundaries, and clean execution under operational constraints.
               </p>
               <p>
-                "I build systems that are modular, observable, and automation-ready. My approach prioritizes maintainability, performance tuning, and cloud-aligned deployment strategies."
+                "I build systems that are modular, observable, and automation-ready. My approach prioritizes maintainability, performance tuning, and cloud-aligned deployment strategies to ensure long-term architectural stability."
               </p>
             </div>
           </div>
@@ -56,14 +55,14 @@ export function About() {
               <div className="relative h-full w-full rounded-2xl overflow-hidden border border-white/10 shadow-2xl bg-secondary/20 flex items-center justify-center p-8">
                 <Image
                   src={technicalImage}
-                  alt="Technical Systems Topology"
+                  alt="Distributed Systems Topology"
                   fill
                   className="object-cover opacity-60 mix-blend-overlay"
                   data-ai-hint="network mesh"
                 />
                 <div className="relative z-10 text-center space-y-4">
                   <div className="text-primary font-headline text-4xl font-bold opacity-20">010101</div>
-                  <div className="text-accent font-headline text-lg tracking-widest uppercase opacity-40">System Architecture</div>
+                  <div className="text-accent font-headline text-lg tracking-widest uppercase opacity-40">Platform Infrastructure</div>
                 </div>
               </div>
             </div>

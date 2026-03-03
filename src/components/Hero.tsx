@@ -1,4 +1,3 @@
-
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { ArrowRight, ChevronDown } from "lucide-react";
@@ -11,24 +10,24 @@ export function Hero() {
 
       <div className="relative z-10 max-w-4xl space-y-8">
         <div className="space-y-4 animate-fade-in-up">
-          <p className="text-primary font-headline tracking-widest text-sm uppercase">Systems Engineer specializing in AI-Driven Automation</p>
+          <p className="text-primary font-headline tracking-widest text-sm uppercase">Distributed Systems & Automation Engineer</p>
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight">
-            AI Systems Architect & <span className="text-primary">Automation</span> Engineer.
+            Platform Engineering & <span className="text-primary">DevOps</span> Architecture.
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-            Designing scalable backend systems, AI orchestration pipelines, and distributed automation frameworks.
+            Designing cloud-native platforms, scalable backend architectures, and observability-driven automation systems built for production reliability.
           </p>
         </div>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 animate-fade-in-up" style={{ animationDelay: '200ms' }}>
           <Button size="lg" className="h-14 px-8 text-lg font-semibold rounded-full group" asChild>
             <Link href="#projects">
-              View My Work
+              View Technical Work
               <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
             </Link>
           </Button>
           <Button size="lg" variant="outline" className="h-14 px-8 text-lg font-semibold rounded-full bg-white/5 border-white/10 hover:bg-white/10" asChild>
-            <Link href="#contact">Let's Talk</Link>
+            <Link href="#contact">Contact Engineer</Link>
           </Button>
         </div>
       </div>

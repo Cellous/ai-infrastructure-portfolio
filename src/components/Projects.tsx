@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useEffect, useRef } from "react";
@@ -13,18 +12,20 @@ const projects = [
   {
     title: "AutoMed-AG2",
     subtitle: "Multi-Agent Coordination Framework",
-    description: "A high-scale orchestration framework designed for coordinating autonomous agents. Focused on strict state management, conflict resolution, and reliable message passing under heavy system constraints.",
+    description: "A high-scale orchestration framework designed for coordinating autonomous agents. Focused on strict state management, concurrency control, and reliable message passing under heavy system constraints.",
+    stack: "Python, FastAPI, gRPC, Redis, Docker, Kubernetes",
     image: PlaceHolderImages.find(img => img.id === 'project-automed-ag2')?.imageUrl || "",
-    tags: ["Distributed Systems", "Agentic AI", "Python", "gRPC"],
+    tags: ["Distributed Systems", "Agentic AI", "Orchestration"],
     demoLink: "#",
     githubLink: "#",
   },
   {
     title: "Agentic RAG Workflow Engine",
     subtitle: "Contextual Intelligence Pipeline",
-    description: "An advanced workflow engine for retrieval-augmented generation. Optimized for scalability and low-latency retrieval across complex vector stores with integrated agent reasoning steps.",
+    description: "An advanced workflow engine for retrieval-augmented generation. Optimized for scalability and low-latency retrieval across complex vector stores with integrated observability.",
+    stack: "Python, Vector DBs, AsyncIO, FastAPI, Prometheus",
     image: PlaceHolderImages.find(img => img.id === 'project-agentic-rag')?.imageUrl || "",
-    tags: ["LLM Ops", "Vector DBs", "FastAPI", "AsyncIO"],
+    tags: ["LLM Ops", "Data Pipelines", "Observability"],
     demoLink: "#",
     githubLink: "#",
   },
@@ -32,17 +33,19 @@ const projects = [
     title: "Distributed Monitoring Engine",
     subtitle: "System Observability Architecture",
     description: "Built for high-performance monitoring of distributed microservices. Emphasizes architecture observability, providing real-time telemetry and predictive anomaly detection.",
+    stack: "Go, Redis, Prometheus, Kafka, Grafana",
     image: PlaceHolderImages.find(img => img.id === 'project-monitoring-sim')?.imageUrl || "",
-    tags: ["Go", "Redis", "Prometheus", "Kafka"],
+    tags: ["Go", "Telemetry", "Reliability"],
     demoLink: "#",
     githubLink: "#",
   },
   {
     title: "Cloud Scale Optimizer",
     subtitle: "Predictive Resource Allocation",
-    description: "Intelligent autoscaling tool that uses predictive modeling to optimize cloud resource consumption, handling dynamic scaling across heterogeneous cloud environments.",
+    description: "Intelligent autoscaling tool that uses predictive modeling to optimize cloud resource consumption, handling dynamic scaling across heterogeneous environments.",
+    stack: "Kubernetes, Terraform, Go, AWS CloudWatch",
     image: PlaceHolderImages.find(img => img.id === 'project-ai-testing')?.imageUrl || "",
-    tags: ["Kubernetes", "Terraform", "Cloud Architecture"],
+    tags: ["K8s", "FinOps", "Auto-scaling"],
     demoLink: "#",
     githubLink: "#",
   },
@@ -74,7 +77,7 @@ export function Projects() {
             <h3 className="text-4xl font-bold tracking-tight">Technical Implementations</h3>
           </div>
           <Link href="#" className="mt-4 md:mt-0 text-primary hover:text-accent font-medium flex items-center transition-colors">
-            View Technical Documentation <ExternalLink className="ml-2 h-4 w-4" />
+            Technical Documentation <ExternalLink className="ml-2 h-4 w-4" />
           </Link>
         </div>
 
@@ -111,9 +114,13 @@ export function Projects() {
                 </div>
                 <h4 className="text-2xl font-bold font-headline">{project.title}</h4>
                 <div className="text-accent text-sm font-medium mb-4">{project.subtitle}</div>
-                <p className="text-muted-foreground leading-relaxed">
+                <p className="text-muted-foreground leading-relaxed mb-6">
                   {project.description}
                 </p>
+                <div className="pt-4 border-t border-white/5">
+                  <p className="text-xs font-headline uppercase tracking-widest text-primary/70 mb-2">Tech Stack</p>
+                  <p className="text-sm font-medium text-muted-foreground">{project.stack}</p>
+                </div>
               </CardContent>
             </Card>
           ))}

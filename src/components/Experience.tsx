@@ -1,29 +1,28 @@
-
 "use client";
 
 import { useEffect, useRef } from "react";
-import { Briefcase, Calendar } from "lucide-react";
+import { Briefcase } from "lucide-react";
 
 const engineeringWork = [
   {
-    role: "Designed multi-agent AI orchestration framework",
-    category: "Architecture & AI",
-    description: "Developed a modular framework for managing inter-agent communication and state synchronization across distributed LLM nodes.",
+    role: "Designed distributed orchestration framework",
+    category: "Architecture & Platform",
+    description: "Architected a distributed coordination framework with strict state management, concurrency control, and containerized deployment patterns for multi-agent systems.",
   },
   {
     role: "Built distributed monitoring simulation engine",
-    category: "Systems Engineering",
-    description: "Architected a high-concurrency simulation environment to test network latency and fault tolerance in large-scale microservices.",
+    category: "Systems & Reliability",
+    description: "Developed a high-concurrency simulation environment to stress-test network latency and infrastructure fault tolerance in microservice architectures.",
   },
   {
     role: "Developed modular backend automation workflows",
-    category: "Automation",
-    description: "Engineered reusable workflow engines that integrate with external APIs and internal data pipelines for automated business logic execution.",
+    category: "Automation & DevOps",
+    description: "Engineered reusable workflow engines that automate CI/CD tasks, external API integrations, and internal data pipelines with deep telemetry logging.",
   },
   {
-    role: "Implemented containerized AI testing environments",
+    role: "Built standardized AI testing environments",
     category: "Infrastructure",
-    description: "Created standardized Docker-based environments for reproducible testing of AI model performance across different hardware configurations.",
+    description: "Created standardized Docker-based environments for reproducible testing and CI integration, ensuring consistent performance across cloud nodes.",
   },
 ];
 
