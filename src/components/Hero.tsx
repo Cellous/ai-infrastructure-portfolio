@@ -8,14 +8,14 @@ export function Hero() {
       <div className="absolute top-1/4 -left-20 w-72 h-72 bg-primary/20 rounded-full blur-[120px] pointer-events-none" />
       <div className="absolute bottom-1/4 -right-20 w-72 h-72 bg-accent/20 rounded-full blur-[120px] pointer-events-none" />
 
-      <div className="relative z-10 max-w-4xl space-y-8">
+      <div className="relative z-10 max-w-5xl space-y-8">
         <div className="space-y-4 animate-fade-in-up">
           <p className="text-primary font-headline tracking-widest text-sm uppercase">Distributed Systems & Automation Engineer</p>
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight">
-            Platform Engineering & <span className="text-primary">DevOps</span> Architecture.
+            Platform Engineer – Distributed Systems & <span className="text-primary">DevOps</span> Architecture.
           </h1>
-          <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-            Designing cloud-native platforms, scalable backend architectures, and observability-driven automation systems built for production reliability.
+          <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+            Building cloud-native internal platforms, automation pipelines, and observability-first infrastructure systems engineered for production reliability.
           </p>
         </div>
 
@@ -27,7 +27,7 @@ export function Hero() {
             </Link>
           </Button>
           <Button size="lg" variant="outline" className="h-14 px-8 text-lg font-semibold rounded-full bg-white/5 border-white/10 hover:bg-white/10" asChild>
-            <Link href="#contact">Contact Engineer</Link>
+            <Link href="#contact">Discuss Platform Collaboration</Link>
           </Button>
         </div>
       </div>
