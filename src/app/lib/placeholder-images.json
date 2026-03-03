@@ -1,0 +1,29 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "project-ai-automation",
+      "description": "AI-powered workflow automation platform dashboard",
+      "imageUrl": "https://picsum.photos/seed/ai-auto/800/600",
+      "imageHint": "automation dashboard"
+    },
+    {
+      "id": "project-distributed-systems",
+      "description": "Visualization of a distributed microservices architecture",
+      "imageUrl": "https://picsum.photos/seed/dist-sys/800/600",
+      "imageHint": "network architecture"
+    },
+    {
+      "id": "project-cloud-infra",
+      "description": "Cloud infrastructure monitoring and scaling interface",
+      "imageUrl": "https://picsum.photos/seed/cloud-mon/800/600",
+      "imageHint": "cloud data"
+    },
+    {
+      "id": "project-nlp-engine",
+      "description": "Natural language processing engine interface with data streams",
+      "imageUrl": "https://picsum.photos/seed/nlp-engine/800/600",
+      "imageHint": "ai software"
+    }
+  ]
+}
