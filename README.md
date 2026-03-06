@@ -1,3 +1,4 @@
+![CI](https://github.com/Cellous/ai-infrastructure-portfolio/actions/workflows/ci.yml/badge.svg)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![TypeScript](https://img.shields.io/badge/TypeScript-Infra-blue)
 ![LLM Ops](https://img.shields.io/badge/LLM-Ops-purple)
