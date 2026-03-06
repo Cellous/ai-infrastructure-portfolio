@@ -1,5 +1,48 @@
-# Firebase Studio
+![License](https://img.shields.io/badge/license-MIT-blue)
+![TypeScript](https://img.shields.io/badge/TypeScript-Infra-blue)
+![LLM Ops](https://img.shields.io/badge/LLM-Ops-purple)
+![Distributed Systems](https://img.shields.io/badge/Distributed-Systems-green)
 
-This is a NextJS starter in Firebase Studio.
+# AI Infrastructure & LLM Ops Engineering Portfolio
 
-To get started, take a look at src/app/page.tsx.
+Production-style AI systems portfolio focused on:
+
+• Deterministic multi-agent orchestration
+• Retrieval-Augmented Generation (RAG) infrastructure
+• Observability-first AI runtimes
+• Distributed systems architecture
+• Cloud-native platform engineering
+
+---
+
+## Core Focus Areas
+
+### Distributed Systems
+Designing scalable, fault-tolerant backend architectures engineered for production reliability.
+
+### LLM Ops & AI Runtime Engineering
+Building controlled, deterministic AI execution pipelines with logging, monitoring, and traceability.
+
+### Retrieval Infrastructure (RAG)
+High-performance vector search, embedding pipelines, and retrieval workflows optimized for latency and reliability.
+
+### Observability & Reliability
+Instrumentation, telemetry, and runtime diagnostics integrated into AI systems from day one.
+
+---
+
+## Tech Stack
+
+- TypeScript / NextJS
+- Node Runtime
+- Vector Databases
+- Redis
+- Kubernetes (Planned)
+- Observability Tooling
+- Cloud Infrastructure Automation
+
+---
+
+## Objective
+
+Engineering production-grade AI infrastructure for government, defense, and enterprise cloud environments.
