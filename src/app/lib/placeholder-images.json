@@ -2,28 +2,28 @@
 {
   "placeholderImages": [
     {
-      "id": "project-automed-ag2",
-      "description": "Visualization of a multi-agent coordination framework architecture",
-      "imageUrl": "https://picsum.photos/seed/automed/800/600",
-      "imageHint": "network architecture"
+      "id": "project-automed-runtime",
+      "description": "Orchestration runtime visualization with state nodes and message paths",
+      "imageUrl": "https://picsum.photos/seed/automed-rt/800/600",
+      "imageHint": "orchestration nodes"
     },
     {
-      "id": "project-agentic-rag",
-      "description": "Workflow engine for agentic RAG systems with data flow paths",
-      "imageUrl": "https://picsum.photos/seed/rag-engine/800/600",
+      "id": "project-agentic-rag-infra",
+      "description": "Retrieval pipeline architecture showing vector indexing and query flows",
+      "imageUrl": "https://picsum.photos/seed/rag-infra/800/600",
       "imageHint": "data pipeline"
     },
     {
-      "id": "project-monitoring-sim",
-      "description": "Distributed monitoring simulation dashboard showing system nodes",
-      "imageUrl": "https://picsum.photos/seed/mon-sim/800/600",
+      "id": "project-model-serving",
+      "description": "Async inference layer dashboard with token streaming telemetry",
+      "imageUrl": "https://picsum.photos/seed/inference-sim/800/600",
       "imageHint": "system monitoring"
     },
     {
-      "id": "project-ai-testing",
-      "description": "Containerized AI testing environment configuration view",
-      "imageUrl": "https://picsum.photos/seed/ai-test/800/600",
-      "imageHint": "cloud terminal"
+      "id": "project-monitoring-ai",
+      "description": "Distributed monitoring simulation for high-throughput AI services",
+      "imageUrl": "https://picsum.photos/seed/ai-mon/800/600",
+      "imageHint": "technical dashboard"
     },
     {
       "id": "technical-abstract",

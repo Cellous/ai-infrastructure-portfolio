@@ -1,3 +1,4 @@
+
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { ArrowRight, ChevronDown } from "lucide-react";
@@ -10,12 +11,12 @@ export function Hero() {
 
       <div className="relative z-10 max-w-5xl space-y-8">
         <div className="space-y-4 animate-fade-in-up">
-          <p className="text-primary font-headline tracking-widest text-sm uppercase">Distributed Systems & Automation Engineer</p>
+          <p className="text-primary font-headline tracking-widest text-sm uppercase">AI Systems Infrastructure & LLM Platform Engineer</p>
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight">
-            Platform Engineer – Distributed Systems & <span className="text-primary">DevOps</span> Architecture.
+            AI Systems Infrastructure & <span className="text-primary">LLM Platform</span> Engineer.
           </h1>
           <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-            Building cloud-native internal platforms, automation pipelines, and observability-first infrastructure systems engineered for production reliability.
+            Designing scalable AI infrastructure, retrieval pipelines, and observability-first LLM systems engineered for deterministic execution and production reliability.
           </p>
         </div>
 

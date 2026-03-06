@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useEffect, useRef } from "react";
@@ -10,42 +11,42 @@ import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 const projects = [
   {
-    title: "AutoMed-AG2",
-    subtitle: "Multi-Agent Coordination Framework",
-    description: "A high-scale orchestration framework designed for coordinating autonomous agents. Focused on strict state management, concurrency control, and reliable message passing under heavy system constraints.",
+    title: "Deterministic Multi-Agent Orchestration Runtime",
+    subtitle: "AutoMed-AG2 Core Engine",
+    description: "A specialized runtime for coordinating autonomous agents with absolute state consistency under concurrent execution. Features deterministic workflow guarantees and resilient message orchestration across distributed nodes.",
     stack: "Python, FastAPI, gRPC, Redis, Docker, Kubernetes",
-    image: PlaceHolderImages.find(img => img.id === 'project-automed-ag2')?.imageUrl || "",
+    image: PlaceHolderImages.find(img => img.id === 'project-automed-runtime')?.imageUrl || "",
     tags: ["Distributed Systems", "Agentic AI", "Orchestration"],
     demoLink: "#",
     githubLink: "#",
   },
   {
     title: "Agentic RAG Workflow Engine",
-    subtitle: "Contextual Intelligence Pipeline",
-    description: "An advanced workflow engine for retrieval-augmented generation. Optimized for scalability and low-latency retrieval across complex vector stores with integrated observability.",
+    subtitle: "High-Performance Retrieval Infra",
+    description: "Production-grade retrieval-augmented generation engine optimized for low-latency retrieval. Engineered high-efficiency embedding pipelines and Vector DB indexing with deep observability for token throughput.",
     stack: "Python, Vector DBs, AsyncIO, FastAPI, Prometheus",
-    image: PlaceHolderImages.find(img => img.id === 'project-agentic-rag')?.imageUrl || "",
+    image: PlaceHolderImages.find(img => img.id === 'project-agentic-rag-infra')?.imageUrl || "",
     tags: ["LLM Ops", "Data Pipelines", "Observability"],
+    demoLink: "#",
+    githubLink: "#",
+  },
+  {
+    title: "High-Throughput Model Serving Simulation",
+    subtitle: "Async Inference Optimization",
+    description: "Simulated load-balanced inference layer managing high-concurrency token streaming. Implemented request batching strategies and optimized async handling to maximize GPU utilization across heterogeneous instances.",
+    stack: "Go, Redis, gRPC, Docker, Prometheus",
+    image: PlaceHolderImages.find(img => img.id === 'project-model-serving')?.imageUrl || "",
+    tags: ["Inference", "Optimization", "High-Throughput"],
     demoLink: "#",
     githubLink: "#",
   },
   {
     title: "Distributed Monitoring Engine",
     subtitle: "System Observability Architecture",
-    description: "Built for high-performance monitoring of distributed microservices. Emphasizes architecture observability, providing real-time telemetry and predictive anomaly detection.",
+    description: "High-performance monitoring engine for distributed AI microservices. Provides real-time telemetry across AI runtime layers, including predictive anomaly detection for scaling events.",
     stack: "Go, Redis, Prometheus, Kafka, Grafana",
-    image: PlaceHolderImages.find(img => img.id === 'project-monitoring-sim')?.imageUrl || "",
+    image: PlaceHolderImages.find(img => img.id === 'project-monitoring-ai')?.imageUrl || "",
     tags: ["Go", "Telemetry", "Reliability"],
-    demoLink: "#",
-    githubLink: "#",
-  },
-  {
-    title: "Cloud Scale Optimizer",
-    subtitle: "Predictive Resource Allocation",
-    description: "Intelligent autoscaling tool that uses predictive modeling to optimize cloud resource consumption, handling dynamic scaling across heterogeneous environments.",
-    stack: "Kubernetes, Terraform, Go, AWS CloudWatch",
-    image: PlaceHolderImages.find(img => img.id === 'project-ai-testing')?.imageUrl || "",
-    tags: ["K8s", "FinOps", "Auto-scaling"],
     demoLink: "#",
     githubLink: "#",
   },
@@ -73,7 +74,7 @@ export function Projects() {
       <div className="max-w-7xl mx-auto">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 reveal-on-scroll">
           <div>
-            <h2 className="text-primary font-headline tracking-wider text-sm uppercase mb-4">Selected Systems Projects</h2>
+            <h2 className="text-primary font-headline tracking-wider text-sm uppercase mb-4">Selected AI Systems Projects</h2>
             <h3 className="text-4xl font-bold tracking-tight">Technical Implementations</h3>
           </div>
           <Link href="#" className="mt-4 md:mt-0 text-primary hover:text-accent font-medium flex items-center transition-colors">
