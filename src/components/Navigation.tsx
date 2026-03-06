@@ -1,4 +1,3 @@
-
 "use client";
 
 import * as React from "react";
@@ -36,7 +35,7 @@ export function Navigation() {
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         <Link href="/" className="font-headline text-2xl font-bold tracking-tighter hover:text-primary transition-colors">
-          M<span className="text-primary">.</span>Portfolio
+          Marcellous Searcy
         </Link>
 
         {/* Desktop Nav */}
