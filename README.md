@@ -16,6 +16,54 @@ Production-style AI systems portfolio focused on:
 
 ---
 
+# AI Infrastructure & LLM Ops Engineering Portfolio
+
+This project models a production-style AI runtime platform including:
+
+- Containerized FastAPI inference service
+- Structured logging and distributed tracing
+- Prometheus metrics instrumentation
+- Kubernetes deployment with autoscaling
+- Terraform infrastructure modeling
+- CI validation pipeline
+
+The goal is to demonstrate end-to-end AI platform engineering principles.
+
+---
+
+## Architecture Overview
+
+Application Layer:
+- FastAPI inference runtime
+
+Observability Layer:
+- Structured JSON logging
+- Prometheus metrics endpoint
+- OpenTelemetry tracing
+
+Container Layer:
+- Dockerized runtime service
+
+Orchestration Layer:
+- Kubernetes deployment
+- Health probes
+- Resource limits
+- Horizontal Pod Autoscaler
+
+Infrastructure Layer:
+- Terraform infrastructure modeling
+
+---
+
+## Repository Structure
+
+backend/  - FastAPI runtime service  
+k8s/      - Kubernetes manifests (Deployment, Service, HPA)  
+infra/    - Terraform infrastructure modeling  
+.github/  - CI pipeline configuration  
+
+---
+
 ## Core Focus Areas
 
 ### Distributed Systems
