@@ -55,6 +55,12 @@ resource constraints, and horizontal scaling configuration.
 Production-style deployment manifests are included under `/k8s`
 including readiness probes, liveness probes, and resource limits.
 
+## Autoscaling
+
+Includes a Kubernetes Horizontal Pod Autoscaler (HPA)
+configured for CPU-based scaling from 2–6 replicas
+to support elastic AI inference workloads.
+
 ---
 
 ## Objective
