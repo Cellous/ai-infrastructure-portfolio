@@ -50,6 +50,11 @@ This repository includes a production-style Kubernetes deployment manifest
 for the AI runtime service with readiness and liveness probes,
 resource constraints, and horizontal scaling configuration.
 
+## Kubernetes
+
+Production-style deployment manifests are included under `/k8s`
+including readiness probes, liveness probes, and resource limits.
+
 ---
 
 ## Objective
