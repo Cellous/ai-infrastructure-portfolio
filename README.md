@@ -61,6 +61,14 @@ Includes a Kubernetes Horizontal Pod Autoscaler (HPA)
 configured for CPU-based scaling from 2–6 replicas
 to support elastic AI inference workloads.
 
+## Observability
+
+The backend runtime includes:
+
+- Structured JSON logging
+- Prometheus metrics endpoint
+- OpenTelemetry distributed tracing
+
 ---
 
 ## Objective
