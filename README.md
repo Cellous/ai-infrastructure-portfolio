@@ -4,17 +4,6 @@
 ![LLM Ops](https://img.shields.io/badge/LLM-Ops-purple)
 ![Distributed Systems](https://img.shields.io/badge/Distributed-Systems-green)
 
-# AI Infrastructure & LLM Ops Engineering Portfolio
-
-Production-style AI systems portfolio focused on:
-
-• Deterministic multi-agent orchestration
-• Retrieval-Augmented Generation (RAG) infrastructure
-• Observability-first AI runtimes
-• Distributed systems architecture
-• Cloud-native platform engineering
-
----
 
 # AI Infrastructure & LLM Ops Engineering Portfolio
 
