@@ -38,9 +38,17 @@ Instrumentation, telemetry, and runtime diagnostics integrated into AI systems f
 - Node Runtime
 - Vector Databases
 - Redis
-- Kubernetes (Planned)
+- Kubernetes 
 - Observability Tooling
 - Cloud Infrastructure Automation
+
+---
+
+## Kubernetes Deployment
+
+This repository includes a production-style Kubernetes deployment manifest
+for the AI runtime service with readiness and liveness probes,
+resource constraints, and horizontal scaling configuration.
 
 ---
 
