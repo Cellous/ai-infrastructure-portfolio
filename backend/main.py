@@ -1,11 +1,29 @@
 from fastapi import FastAPI, Request
+from fastapi.responses import Response
 import logging
 import json
 import time
 import uuid
 from datetime import datetime
+from prometheus_client import Counter, Histogram, generate_latest, CONTENT_TYPE_LATEST
 
 app = FastAPI()
+
+# -----------------------------
+# Prometheus Metrics
+# -----------------------------
+
+REQUEST_COUNT = Counter(
+    "ai_runtime_requests_total",
+    "Total HTTP requests",
+    ["method", "endpoint", "status"]
+)
+
+REQUEST_LATENCY = Histogram(
+    "ai_runtime_request_duration_seconds",
+    "HTTP request latency",
+    ["endpoint"]
+)
 
 # -----------------------------
 # Structured Logger
@@ -42,7 +60,7 @@ def log_event(level: str, **kwargs):
 
 
 # -----------------------------
-# Middleware with Request ID
+# Middleware
 # -----------------------------
 
 @app.middleware("http")
@@ -52,8 +70,20 @@ async def log_requests(request: Request, call_next):
 
     response = await call_next(request)
 
-    duration = round((time.time() - start_time) * 1000, 2)
+    duration = time.time() - start_time
 
+    # Metrics
+    REQUEST_COUNT.labels(
+        method=request.method,
+        endpoint=request.url.path,
+        status=response.status_code
+    ).inc()
+
+    REQUEST_LATENCY.labels(
+        endpoint=request.url.path
+    ).observe(duration)
+
+    # Structured log
     log_event(
         "info",
         event="http_request",
@@ -61,7 +91,7 @@ async def log_requests(request: Request, call_next):
         method=request.method,
         path=request.url.path,
         status_code=response.status_code,
-        duration_ms=duration
+        duration_ms=round(duration * 1000, 2)
     )
 
     response.headers["X-Request-ID"] = request_id
@@ -74,18 +104,16 @@ async def log_requests(request: Request, call_next):
 
 @app.get("/health")
 def health():
-    log_event(
-        "info",
-        event="health_check"
-    )
+    log_event("info", event="health_check")
     return {"status": "ok"}
 
 
 @app.get("/infer")
 def infer(query: str):
-    log_event(
-        "info",
-        event="inference_request",
-        query=query
-    )
+    log_event("info", event="inference_request", query=query)
     return {"result": f"Processed: {query}"}
+
+
+@app.get("/metrics")
+def metrics():
+    return Response(generate_latest(), media_type=CONTENT_TYPE_LATEST)
